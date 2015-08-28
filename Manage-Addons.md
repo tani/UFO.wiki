@@ -14,7 +14,7 @@ $ ufo addon-remove repl
 $ ufo addon-remove build
 ```
 
-## Usage Addons
+## Usage for Addons
 ```
 $ ufo <addons-name>
 $ ufo repl
