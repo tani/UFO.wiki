@@ -1,3 +1,6 @@
+UFO has `apt` style sub commands,
+
+`install <package-url>` and `remove <package-name>` ,`update <package-url>`
 ## Install
 
 ```
