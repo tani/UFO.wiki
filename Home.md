@@ -1,4 +1,5 @@
-# Welcome to the UFO wiki!
+Welcome to the UFO wiki!
+
 ## Description
 **UFO** is a Roswell Script Manager.
 
