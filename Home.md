@@ -4,7 +4,7 @@ Welcome to the UFO wiki!
 **UFO** is a Roswell Script Manager.
 
 ## Features
-### Quick Install and Execute.
+### Easy to Install and Execute.
 You can install Roswell Script on internet,
 as easy as Quicklisp.
 ```
