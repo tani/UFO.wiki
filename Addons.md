@@ -6,6 +6,7 @@ and you can use `install` and `update` sub commands.
 ```
 $ ufo install gh://ta2gch/cl-pov
 $ ufo update gh://ta2gch/cl-pov
+$ ufo remove cl-pov
 ```
 
 _This Addon needs `$HOME/common-lisp` directory._
