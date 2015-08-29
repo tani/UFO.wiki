@@ -1,0 +1,2 @@
+- directory to install github addons is moved `~/common-lisp/` to `<ql:*quicklisp-home*>/local-projects`
+- `init` addon supports `init -p` option.
