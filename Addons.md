@@ -15,4 +15,4 @@ subcommand is `init`.
 - `ufo init <file-name>` generate temprate of Roswell Script
 - `ufo init -p <project-name>` generate temprate of CommonLisp Project
 
-`-p` option ask you 5 parameter, _author_, _email_, _licese_, _description_.
+`-p` option ask you 4 parameter, _author_, _email_, _licese_, _description_.
