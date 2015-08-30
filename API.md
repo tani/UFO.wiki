@@ -1,4 +1,4 @@
-UFO provide some APIs.
+UFO provide some API.
 if you want to use it in your Roswell Script,write 
 ```
 (ql:quickload :ufo)
