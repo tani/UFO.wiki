@@ -5,7 +5,7 @@ if you want to use it in your Roswell Script,write
 ```
 in head of your file.
 
-## APIs
+## API
 ### `UFO:UFO (subcommand &rest args)`
 same as `ufo` command.
 ```lisp
