@@ -14,7 +14,7 @@ $ ufo install https://example.com/test.ros # Only this!
 ### Schemes Extension
 UFO has mercurial style _schemes extension_.
 
-`gist://example.com/sample.com` , `file:///path/to/roswell/script/test.ros`
+`gist://example.com/sample.com` , `file:///path/to/roswell/script/test.ros`,etc ...
 
 Off cause, you can use `http://` and `https://`.
 
